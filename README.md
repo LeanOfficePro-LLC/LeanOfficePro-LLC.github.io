@@ -9,7 +9,6 @@ Static site for Lean Office Pro LLC, served free by GitHub Pages. Plain HTML and
 | Services | `/services/` | Consulting offer for small businesses |
 | Support | `/support/` | App Store **support URL** |
 | Privacy | `/privacy/` | App Store **privacy policy URL** |
-| Notes | `/notes/` | Business articles carried over from the WordPress site |
 
 ## Rules
 
