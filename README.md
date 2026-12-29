@@ -5,6 +5,7 @@ Static site for Lean Office Pro LLC, served free by GitHub Pages. Plain HTML and
 | Page | Path | Why it exists |
 |---|---|---|
 | Home | `/` | Who the company is (Apple organization enrollment needs a working site) |
+| About Us | `/about/` | Who we are, the 2028 goal, the grand plan, what we sell and our rules (every buy button links here) |
 | Apps | `/apps/` | Know Your Loop (iPhone) and LeanOfficePro 5S (Windows) |
 | Services | `/services/` | Consulting offer for small businesses |
 | Support | `/support/` | App Store **support URL** |
